@@ -1,0 +1,10 @@
+**
+!go.mod
+!main.go
+!package*.json
+!scripts/
+!scripts/**
+!public/
+!public/**
+!src/
+!src/**
